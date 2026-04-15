@@ -23,9 +23,6 @@ Construir um portfólio prático, aplicando na prática os conhecimentos adquiri
 
 ## 📌 Projetos
 
-- 💰 Sistema Bancário simples em Java  
-  Simula operações básicas como saque, depósito e saldo.
-
 - 🌐 Página Web Simples  
   Estrutura básica utilizando HTML e CSS.
 
